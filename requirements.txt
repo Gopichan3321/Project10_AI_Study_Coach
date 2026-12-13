@@ -1,0 +1,8 @@
+anthropic>=0.40
+rank-bm25
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
+streamlit

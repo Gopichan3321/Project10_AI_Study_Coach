@@ -1,0 +1,548 @@
+[
+ {
+  "id": "excel_basics_q1",
+  "topic": "excel_basics",
+  "question": "Which reference stays fixed when a formula is copied?",
+  "options": [
+   "A1",
+   "$A$1",
+   "A$1:B1",
+   "R1C1"
+  ],
+  "answer": 1,
+  "explanation": "The dollar signs lock both the column and the row."
+ },
+ {
+  "id": "excel_basics_q2",
+  "topic": "excel_basics",
+  "question": "Which function adds values that meet several conditions?",
+  "options": [
+   "SUM",
+   "SUMIF",
+   "SUMIFS",
+   "COUNTIFS"
+  ],
+  "answer": 2,
+  "explanation": "SUMIFS supports multiple criteria ranges."
+ },
+ {
+  "id": "excel_basics_q3",
+  "topic": "excel_basics",
+  "question": "What does TRIM do?",
+  "options": [
+   "Rounds numbers",
+   "Removes extra spaces",
+   "Deletes blank rows",
+   "Splits text"
+  ],
+  "answer": 1,
+  "explanation": "TRIM removes leading, trailing and repeated spaces."
+ },
+ {
+  "id": "excel_pivots_q1",
+  "topic": "excel_pivots",
+  "question": "What must you do after the source data of a pivot table changes?",
+  "options": [
+   "Rebuild it",
+   "Refresh it",
+   "Sort it",
+   "Nothing"
+  ],
+  "answer": 1,
+  "explanation": "Pivot tables cache data; Refresh updates them."
+ },
+ {
+  "id": "excel_pivots_q2",
+  "topic": "excel_pivots",
+  "question": "An advantage of XLOOKUP over VLOOKUP is that it\u2026",
+  "options": [
+   "is faster to type",
+   "can look to the left",
+   "only works on numbers",
+   "needs sorted data"
+  ],
+  "answer": 1,
+  "explanation": "XLOOKUP can return values from columns to the left of the lookup column."
+ },
+ {
+  "id": "excel_pivots_q3",
+  "topic": "excel_pivots",
+  "question": "Slicers are used to\u2026",
+  "options": [
+   "clean data",
+   "filter pivot tables visually",
+   "write macros",
+   "merge cells"
+  ],
+  "answer": 1,
+  "explanation": "Slicers are clickable filter buttons."
+ },
+ {
+  "id": "sql_basics_q1",
+  "topic": "sql_basics",
+  "question": "How do you correctly find rows where city is missing?",
+  "options": [
+   "city = NULL",
+   "city IS NULL",
+   "city == ''",
+   "city LIKE NULL"
+  ],
+  "answer": 1,
+  "explanation": "NULL is unknown, so comparisons with = never match; use IS NULL."
+ },
+ {
+  "id": "sql_basics_q2",
+  "topic": "sql_basics",
+  "question": "Which clause runs first logically?",
+  "options": [
+   "SELECT",
+   "WHERE",
+   "FROM",
+   "ORDER BY"
+  ],
+  "answer": 2,
+  "explanation": "FROM is evaluated first, then WHERE."
+ },
+ {
+  "id": "sql_basics_q3",
+  "topic": "sql_basics",
+  "question": "LIKE 'Hyd%' matches\u2026",
+  "options": [
+   "values ending in Hyd",
+   "values starting with Hyd",
+   "exactly 'Hyd'",
+   "values containing a %"
+  ],
+  "answer": 1,
+  "explanation": "% is a wildcard for any characters after 'Hyd'."
+ },
+ {
+  "id": "sql_joins_q1",
+  "topic": "sql_joins",
+  "question": "Which join returns all customers, even those with no orders?",
+  "options": [
+   "INNER JOIN",
+   "LEFT JOIN from customers",
+   "CROSS JOIN",
+   "RIGHT JOIN from customers"
+  ],
+  "answer": 1,
+  "explanation": "LEFT JOIN keeps all rows from the left (customers) table."
+ },
+ {
+  "id": "sql_joins_q2",
+  "topic": "sql_joins",
+  "question": "To keep only groups whose total sales exceed 1 lakh, use\u2026",
+  "options": [
+   "WHERE",
+   "HAVING",
+   "ORDER BY",
+   "LIMIT"
+  ],
+  "answer": 1,
+  "explanation": "HAVING filters after aggregation."
+ },
+ {
+  "id": "sql_joins_q3",
+  "topic": "sql_joins",
+  "question": "A common bug when joining orders to order_items and summing order totals is\u2026",
+  "options": [
+   "NULLs",
+   "double counting",
+   "slow sorting",
+   "wrong aliases"
+  ],
+  "answer": 1,
+  "explanation": "One-to-many joins repeat the order row for each item."
+ },
+ {
+  "id": "sql_window_q1",
+  "topic": "sql_window",
+  "question": "Which function gives tied rows the same rank without gaps?",
+  "options": [
+   "ROW_NUMBER",
+   "RANK",
+   "DENSE_RANK",
+   "NTILE"
+  ],
+  "answer": 2,
+  "explanation": "DENSE_RANK: 1,1,2. RANK would give 1,1,3."
+ },
+ {
+  "id": "sql_window_q2",
+  "topic": "sql_window",
+  "question": "To compare this month's sales with last month's in the same query, use\u2026",
+  "options": [
+   "LEAD",
+   "LAG",
+   "COUNT",
+   "HAVING"
+  ],
+  "answer": 1,
+  "explanation": "LAG returns the previous row's value."
+ },
+ {
+  "id": "sql_window_q3",
+  "topic": "sql_window",
+  "question": "What does PARTITION BY do in a window function?",
+  "options": [
+   "Sorts the output",
+   "Restarts the calculation per group",
+   "Removes duplicates",
+   "Joins tables"
+  ],
+  "answer": 1,
+  "explanation": "The window is computed separately for each partition."
+ },
+ {
+  "id": "stats_desc_q1",
+  "topic": "stats_desc",
+  "question": "For a right-skewed salary distribution, which is the better 'typical' value?",
+  "options": [
+   "Mean",
+   "Median",
+   "Max",
+   "Range"
+  ],
+  "answer": 1,
+  "explanation": "The median is not pulled by the high tail."
+ },
+ {
+  "id": "stats_desc_q2",
+  "topic": "stats_desc",
+  "question": "How is the interquartile range (IQR) calculated?",
+  "options": [
+   "Max \u2212 Min",
+   "Q3 \u2212 Q1",
+   "Mean \u2212 Median",
+   "SD\u00b2"
+  ],
+  "answer": 1,
+  "explanation": "The interquartile range covers the middle 50%."
+ },
+ {
+  "id": "stats_desc_q3",
+  "topic": "stats_desc",
+  "question": "In right-skewed data, usually\u2026",
+  "options": [
+   "mean < median",
+   "mean = median",
+   "mean > median",
+   "SD = 0"
+  ],
+  "answer": 2,
+  "explanation": "The long right tail pulls the mean up."
+ },
+ {
+  "id": "stats_inference_q1",
+  "topic": "stats_inference",
+  "question": "A p-value of 0.02 with \u03b1 = 0.05 means\u2026",
+  "options": [
+   "accept H0",
+   "reject H0",
+   "the effect is large",
+   "the test failed"
+  ],
+  "answer": 1,
+  "explanation": "p < \u03b1, so we reject the null hypothesis."
+ },
+ {
+  "id": "stats_inference_q2",
+  "topic": "stats_inference",
+  "question": "Which test compares the means of three or more groups?",
+  "options": [
+   "t-test",
+   "chi-square",
+   "ANOVA",
+   "correlation"
+  ],
+  "answer": 2,
+  "explanation": "One-way ANOVA compares 3+ group means."
+ },
+ {
+  "id": "stats_inference_q3",
+  "topic": "stats_inference",
+  "question": "With a very large sample, a tiny difference can be\u2026",
+  "options": [
+   "never significant",
+   "statistically significant but unimportant",
+   "always important",
+   "a Type II error"
+  ],
+  "answer": 1,
+  "explanation": "Large n makes small effects significant, so check the effect size."
+ },
+ {
+  "id": "python_basics_q1",
+  "topic": "python_basics",
+  "question": "Which container stores key \u2192 value pairs?",
+  "options": [
+   "list",
+   "tuple",
+   "dict",
+   "set"
+  ],
+  "answer": 2,
+  "explanation": "Dictionaries map keys to values."
+ },
+ {
+  "id": "python_basics_q2",
+  "topic": "python_basics",
+  "question": "Which of these is immutable?",
+  "options": [
+   "list",
+   "dict",
+   "set",
+   "tuple"
+  ],
+  "answer": 3,
+  "explanation": "Tuples can't be changed after creation."
+ },
+ {
+  "id": "python_basics_q3",
+  "topic": "python_basics",
+  "question": "`[x*2 for x in nums if x > 0]` is a\u2026",
+  "options": [
+   "generator function",
+   "list comprehension",
+   "lambda",
+   "dict comprehension"
+  ],
+  "answer": 1,
+  "explanation": "It's a list comprehension with a filter."
+ },
+ {
+  "id": "pandas_q1",
+  "topic": "pandas",
+  "question": "Which selects rows and columns by label?",
+  "options": [
+   "iloc",
+   "loc",
+   "at_index",
+   "query_pos"
+  ],
+  "answer": 1,
+  "explanation": ".loc is label-based; .iloc is position-based."
+ },
+ {
+  "id": "pandas_q2",
+  "topic": "pandas",
+  "question": "How do you count missing values per column?",
+  "options": [
+   "df.count()",
+   "df.isna().sum()",
+   "df.nulls()",
+   "df.describe()"
+  ],
+  "answer": 1,
+  "explanation": "isna() gives booleans; sum() counts the Trues."
+ },
+ {
+  "id": "pandas_q3",
+  "topic": "pandas",
+  "question": "`pd.merge(a, b, on='id', how='left')` is most like\u2026",
+  "options": [
+   "UNION",
+   "LEFT JOIN",
+   "GROUP BY",
+   "PIVOT"
+  ],
+  "answer": 1,
+  "explanation": "It's the pandas version of a SQL LEFT JOIN."
+ },
+ {
+  "id": "viz_q1",
+  "topic": "viz",
+  "question": "Best chart to show monthly sales over two years?",
+  "options": [
+   "Pie",
+   "Line",
+   "Scatter",
+   "Histogram"
+  ],
+  "answer": 1,
+  "explanation": "Line charts show change over time."
+ },
+ {
+  "id": "viz_q2",
+  "topic": "viz",
+  "question": "To see the distribution of customer ages, use a\u2026",
+  "options": [
+   "histogram",
+   "pie chart",
+   "line chart",
+   "map"
+  ],
+  "answer": 0,
+  "explanation": "Histograms show distributions."
+ },
+ {
+  "id": "viz_q3",
+  "topic": "viz",
+  "question": "A good chart title\u2026",
+  "options": [
+   "names the dataset",
+   "states the insight",
+   "is always 'Chart 1'",
+   "is optional"
+  ],
+  "answer": 1,
+  "explanation": "Titles should tell the reader the takeaway."
+ },
+ {
+  "id": "powerbi_model_q1",
+  "topic": "powerbi_model",
+  "question": "In a star schema, the sales transactions table is the\u2026",
+  "options": [
+   "dimension table",
+   "fact table",
+   "bridge table",
+   "lookup table"
+  ],
+  "answer": 1,
+  "explanation": "Transactions with measures are facts."
+ },
+ {
+  "id": "powerbi_model_q2",
+  "topic": "powerbi_model",
+  "question": "Relationships from dimension to fact are usually\u2026",
+  "options": [
+   "many-to-many",
+   "one-to-many",
+   "one-to-one",
+   "none"
+  ],
+  "answer": 1,
+  "explanation": "One dimension row relates to many fact rows."
+ },
+ {
+  "id": "powerbi_model_q3",
+  "topic": "powerbi_model",
+  "question": "Where do you clean and transform data before loading in Power BI?",
+  "options": [
+   "DAX",
+   "Power Query",
+   "Report view",
+   "Slicers"
+  ],
+  "answer": 1,
+  "explanation": "Power Query is the ETL layer."
+ },
+ {
+  "id": "dax_q1",
+  "topic": "dax",
+  "question": "Which DAX function changes the filter context?",
+  "options": [
+   "SUM",
+   "CALCULATE",
+   "RELATED",
+   "FORMAT"
+  ],
+  "answer": 1,
+  "explanation": "CALCULATE evaluates an expression in a modified filter context."
+ },
+ {
+  "id": "dax_q2",
+  "topic": "dax",
+  "question": "Why use DIVIDE instead of '/'?",
+  "options": [
+   "Faster",
+   "Handles divide-by-zero",
+   "Rounds results",
+   "Required for measures"
+  ],
+  "answer": 1,
+  "explanation": "DIVIDE returns blank (or an alternate value) when the denominator is 0."
+ },
+ {
+  "id": "dax_q3",
+  "topic": "dax",
+  "question": "SAMEPERIODLASTYEAR needs\u2026",
+  "options": [
+   "a calculated column",
+   "a proper date table",
+   "DirectQuery",
+   "a slicer"
+  ],
+  "answer": 1,
+  "explanation": "Time intelligence relies on a continuous, marked date table."
+ },
+ {
+  "id": "ml_intro_q1",
+  "topic": "ml_intro",
+  "question": "Predicting whether a customer will churn (yes/no) is\u2026",
+  "options": [
+   "regression",
+   "classification",
+   "clustering",
+   "forecasting"
+  ],
+  "answer": 1,
+  "explanation": "The target is a category."
+ },
+ {
+  "id": "ml_intro_q2",
+  "topic": "ml_intro",
+  "question": "High training accuracy but low test accuracy suggests\u2026",
+  "options": [
+   "underfitting",
+   "overfitting",
+   "data leakage fixed",
+   "perfect model"
+  ],
+  "answer": 1,
+  "explanation": "The model memorised the training data."
+ },
+ {
+  "id": "ml_intro_q3",
+  "topic": "ml_intro",
+  "question": "For fraud detection, missing a fraud case is costly, so focus on\u2026",
+  "options": [
+   "recall",
+   "RMSE",
+   "R\u00b2",
+   "accuracy only"
+  ],
+  "answer": 0,
+  "explanation": "Recall = share of actual frauds caught."
+ },
+ {
+  "id": "capstone_q1",
+  "topic": "capstone",
+  "question": "A strong project write-up follows\u2026",
+  "options": [
+   "code \u2192 charts",
+   "problem \u2192 data \u2192 actions \u2192 results \u2192 recommendations",
+   "results only",
+   "tools list"
+  ],
+  "answer": 1,
+  "explanation": "It tells a business story end to end."
+ },
+ {
+  "id": "capstone_q2",
+  "topic": "capstone",
+  "question": "'Cut reporting time by 80%' is an example of\u2026",
+  "options": [
+   "a tool",
+   "quantified impact",
+   "a hypothesis",
+   "a dataset"
+  ],
+  "answer": 1,
+  "explanation": "Numbers make impact concrete."
+ },
+ {
+  "id": "capstone_q3",
+  "topic": "capstone",
+  "question": "For interviews, prepare to explain\u2026",
+  "options": [
+   "only the code",
+   "the question, the hardest problem and the decision supported",
+   "your font choices",
+   "nothing"
+  ],
+  "answer": 1,
+  "explanation": "Interviewers look for judgement and impact."
+ }
+]

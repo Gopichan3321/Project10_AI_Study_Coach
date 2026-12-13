@@ -1,0 +1,159 @@
+{
+ "mode": "demo",
+ "n_topics": 14,
+ "course_hours": 65,
+ "plan": {
+  "start": "2026-12-14",
+  "finish": "2027-02-22",
+  "weeks": 11,
+  "total_hours": 61.0,
+  "on_track": true,
+  "hours_per_week": 6.0
+ },
+ "plan_scenarios": [
+  {
+   "hours/week": 3,
+   "weeks": 21,
+   "finish": "2027-05-04",
+   "on track": false,
+   "days late": 34,
+   "prereqs & capacity valid": true
+  },
+  {
+   "hours/week": 4,
+   "weeks": 16,
+   "finish": "2027-03-30",
+   "on track": true,
+   "days late": 0,
+   "prereqs & capacity valid": true
+  },
+  {
+   "hours/week": 5,
+   "weeks": 13,
+   "finish": "2027-03-09",
+   "on track": true,
+   "days late": 0,
+   "prereqs & capacity valid": true
+  },
+  {
+   "hours/week": 6,
+   "weeks": 11,
+   "finish": "2027-02-22",
+   "on track": true,
+   "days late": 0,
+   "prereqs & capacity valid": true
+  },
+  {
+   "hours/week": 8,
+   "weeks": 8,
+   "finish": "2027-02-04",
+   "on track": true,
+   "days late": 0,
+   "prereqs & capacity valid": true
+  },
+  {
+   "hours/week": 10,
+   "weeks": 7,
+   "finish": "2027-01-25",
+   "on track": true,
+   "days late": 0,
+   "prereqs & capacity valid": true
+  }
+ ],
+ "router_accuracy": 0.8888888888888888,
+ "retrieval_hit1": 0.9285714285714286,
+ "retrieval_hit3": 0.9761904761904762,
+ "bank_valid": 1.0,
+ "broken_caught": 5,
+ "broken_total": 5,
+ "simulation": [
+  {
+   "hours/week": 4,
+   "strategy": "static",
+   "avg knowledge": 0.485,
+   "weakest topic": 0.308,
+   "topics job-ready (\u22650.7)": 0.105
+  },
+  {
+   "hours/week": 4,
+   "strategy": "adaptive",
+   "avg knowledge": 0.628,
+   "weakest topic": 0.0,
+   "topics job-ready (\u22650.7)": 0.709
+  },
+  {
+   "hours/week": 5,
+   "strategy": "static",
+   "avg knowledge": 0.802,
+   "weakest topic": 0.39,
+   "topics job-ready (\u22650.7)": 0.857
+  },
+  {
+   "hours/week": 5,
+   "strategy": "adaptive",
+   "avg knowledge": 0.772,
+   "weakest topic": 0.045,
+   "topics job-ready (\u22650.7)": 0.877
+  },
+  {
+   "hours/week": 6,
+   "strategy": "static",
+   "avg knowledge": 0.908,
+   "weakest topic": 0.721,
+   "topics job-ready (\u22650.7)": 0.984
+  },
+  {
+   "hours/week": 6,
+   "strategy": "adaptive",
+   "avg knowledge": 0.872,
+   "weakest topic": 0.828,
+   "topics job-ready (\u22650.7)": 0.997
+  },
+  {
+   "hours/week": 8,
+   "strategy": "static",
+   "avg knowledge": 0.992,
+   "weakest topic": 0.985,
+   "topics job-ready (\u22650.7)": 1.0
+  },
+  {
+   "hours/week": 8,
+   "strategy": "adaptive",
+   "avg knowledge": 0.988,
+   "weakest topic": 0.986,
+   "topics job-ready (\u22650.7)": 1.0
+  }
+ ],
+ "session": [
+  {
+   "learner": "Quiz me on SQL joins",
+   "agents": "Router \u2192 QuizMaster \u2192 Reviewer",
+   "what happened": "approved"
+  },
+  {
+   "learner": "1 b, 2 a, 3 b",
+   "agents": "Router \u2192 Grader (tool)",
+   "what happened": "score 67%, mastery 0.67, next review 2026-12-17"
+  },
+  {
+   "learner": "Quiz me on DAX",
+   "agents": "Router \u2192 QuizMaster \u2192 Reviewer",
+   "what happened": "approved"
+  },
+  {
+   "learner": "1 b 2 b 3 b",
+   "agents": "Router \u2192 Grader (tool)",
+   "what happened": "score 100%, mastery 1.00, next review 2026-12-17"
+  },
+  {
+   "learner": "How am I doing? What next?",
+   "agents": "Router \u2192 Coach",
+   "what happened": "2 topics mastered, 0 weak"
+  },
+  {
+   "learner": "I want to start machine learning sooner, update my plan",
+   "agents": "Router \u2192 Planner \u2192 Reviewer",
+   "what happened": "plan valid"
+  }
+ ]
+}
